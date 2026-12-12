@@ -22,4 +22,21 @@ void assign_index(t_stack *stack_a)
 }
 
 
-//is_sorted
+int is_sorted(t_stack *stack_a)
+{
+    t_stack *next;
+    while(stack_a)
+    {
+        next = stack_a->next;
+        while(next)
+        {
+            if(stack_a->value < next->value)
+                next = next->next;
+            else
+                return 0;
+        }
+        stack_a = stack_a->next;
+    }
+
+    return 1;
+}

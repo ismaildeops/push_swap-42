@@ -11,10 +11,10 @@ typedef struct s_stack
     int             index;
     struct s_stack  *next;
 } t_stack;
-
+int is_sorted(t_stack *stack_a);
+void sort_simple(t_stack **stack_a, t_stack **stack_b);
 int is_valid(char *str);
 int	ft_atoi(const char *nptr);
-
 int swap_stack(t_stack **stack);
 int rotate_stack(t_stack **stack);
 int reverse_rotate_stack(t_stack **stack);
