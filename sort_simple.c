@@ -2,8 +2,8 @@
 
 static int	min_position(t_stack *stack)
 {
-    int min;
     int pos;
+	int min;
     int i = 0;
     int j;
     t_stack *next;

@@ -1,0 +1,16 @@
+#include "push_swap.h"
+
+void    adaptive_sort(t_node **stack_a, t_node **stack_b)
+{
+    double d;
+
+    d = disorder(*stack_a);
+
+    if (d < 0.2)
+        sort_simple(stack_a, stack_b);
+    else if (d < 0.5)
+        sort_medium(stack_a, stack_b);
+    else
+        sort_complex(stack_a, stack_b);
+}
+

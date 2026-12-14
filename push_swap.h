@@ -32,4 +32,7 @@ void rrb(t_stack **stack_b);
 void rrr(t_stack **stack_a, t_stack **stack_b);
 int duble_cates(t_stack *head);
 int build_stack(t_stack **, int ac, char **av);
+int stack_size(t_stack *);
+void sort_medium(t_stack **);
+void adaptive_sort(t_node **stack_a, t_node **stack_b);
 #endif

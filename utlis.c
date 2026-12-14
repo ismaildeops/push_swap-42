@@ -21,7 +21,6 @@ void assign_index(t_stack *stack_a)
     }
 }
 
-
 int is_sorted(t_stack *stack_a)
 {
     t_stack *next;
@@ -39,4 +38,15 @@ int is_sorted(t_stack *stack_a)
     }
 
     return 1;
+}
+
+int stack_size(t_stack *stack)
+{
+	int size = 0;
+	while(stack)
+	{
+		stack = stack->next;
+		size++;
+	}
+	return size;
 }

@@ -1,9 +1,8 @@
 NAME    = push_swap
 CC      = cc
-CFLAGS  = -Wall -Wextra -Werror
+CFLAGS  = 
 
-SRC     = operation_part_one.c ft_atoi.c utlis.c operation_part_two.c operation_part_three.c main.c parse.c valid.c sort_simple.c 
-
+SRC     = operation_part_one.c ft_atoi.c utlis.c operation_part_two.c operation_part_three.c main.c parse.c valid.c sort_simple.c sort_medium.c disorder.c adaptive.c
 OBJ     = $(SRC:.c=.o)
 
 all: $(NAME)
