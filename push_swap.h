@@ -48,5 +48,6 @@ void sort_five(t_stack **a, t_stack **b);
 void sort_four(t_stack **a, t_stack **b);
 void free_split(char **args);
 char	**ft_split(char const *s, char c);
+int	ft_strcmp(char *s1, char *s2);
 
 #endif

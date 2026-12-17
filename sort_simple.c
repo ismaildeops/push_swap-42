@@ -2,29 +2,26 @@
 
 static int	min_position(t_stack *stack)
 {
-    int pos;
-	int min;
-    int i = 0;
-    int j;
-    t_stack *next;
-    while(stack)
-    {
-        next = stack->next;
-        while(next)
-        {
-            j = i + 1;
-            if(stack->value > next->value)
-            {
-                min = next->value;
-                pos = j;
-            }
-            next = next->next;
-        }
-        stack = stack->next;
-        i++;
-    }
-    return pos;
+	int	min;
+	int	pos;
+	int	i;
+
+	min = stack->value;
+	pos = 0;
+	i = 0;
+	while (stack)
+	{
+		if (stack->value < min)
+		{
+			min = stack->value;
+			pos = i;
+		}
+		stack = stack->next;
+		i++;
+	}
+	return (pos);
 }
+
 static void	bring_to_top(t_stack **a, int pos)
 {
     int i = 0;
