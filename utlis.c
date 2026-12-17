@@ -50,3 +50,28 @@ int stack_size(t_stack *stack)
 	}
 	return size;
 }
+
+
+void free_stack(t_stack **stack)
+{
+    t_stack *save;
+    while (*stack)
+    {   
+        save = (*stack)->next;
+        free(*stack);
+        *stack = save;
+    }
+}
+
+void free_split(char **args)
+{
+    int	i;
+
+	i = 0;
+	while (args[i])
+	{
+		free(args[i]);
+		i++;
+	}
+	free(args);
+}
