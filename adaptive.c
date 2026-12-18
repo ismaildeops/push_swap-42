@@ -13,4 +13,3 @@ void    adaptive_sort(t_stack **stack_a, t_stack **stack_b)
     else
         sort_complex(stack_a, stack_b);
 }
-

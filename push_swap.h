@@ -35,7 +35,6 @@ void rrr(t_stack **stack_a, t_stack **stack_b);
 int duble_cates(t_stack *head);
 int build_stack(t_stack **, int ac, char **av);
 int stack_size(t_stack *);
-void sort_medium(t_stack **, t_stack **);
 void adaptive_sort(t_stack **stack_a, t_stack **stack_b);
 int position_of_max_rank(t_stack *stack_a);
 void sort_complex(t_stack **a, t_stack **b);
@@ -49,5 +48,6 @@ void sort_four(t_stack **a, t_stack **b);
 void free_split(char **args);
 char	**ft_split(char const *s, char c);
 int	ft_strcmp(char *s1, char *s2);
+void sort_medium(t_stack **stack_a, t_stack **stack_b);
 
 #endif
